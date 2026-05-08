@@ -27,6 +27,10 @@ yarn-error.log*
 
 # local env files
 .env*.local
+<<<<<<< HEAD
+=======
+.env
+>>>>>>> a74e61c380e8c0ceea794a59e7547f2fc4d9e5a0
 
 # vercel
 .vercel
