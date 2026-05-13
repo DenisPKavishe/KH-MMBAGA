@@ -34,14 +34,14 @@ export default function AboutHero() {
       <div className="relative z-10 max-w-5xl mx-auto px-6 text-center">
         <div className="reveal-hero transition-all duration-700">
           <span className="inline-block bg-orange-500/90 backdrop-blur-sm text-white text-sm font-semibold px-5 py-2 rounded-full shadow-lg animate-pulse-slow mb-4">
-            <i className="fas fa-hard-hat mr-2"></i> Since 2008 | Tanzania's Trusted Partner
+            <i className="fas fa-hard-hat mr-2"></i> Since 2026 | Tanzania's Trusted Partner
           </span>
           <h1 className="text-5xl md:text-7xl font-black text-white leading-tight drop-shadow-2xl mb-4">
             KH MMBAGA 
           </h1>
           <p className="text-xl md:text-2xl text-gray-100 max-w-2xl mx-auto font-light leading-relaxed bg-black/30 p-4 rounded-2xl backdrop-blur-sm">
             Premier construction & supply partner with proven expertise in Arusha, Moshi, and beyond. 
-            Trusted by breweries, industries & enterprises.
+            Trusted by different industries & enterprises.
           </p>
         </div>
       </div>

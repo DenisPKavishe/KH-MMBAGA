@@ -33,7 +33,7 @@ export default function ProjectsCTA() {
             Book Your <span className="text-orange-500">Construction or Supply</span> Project
           </h3>
           <p className="text-gray-600 text-lg leading-relaxed mb-6">
-            Ready to start your next industrial or commercial project? Our Arusha & Moshi experts deliver excellence on time. From brewery coatings to mega structures — let's bring your vision to life.
+            Ready to start your next industrial or commercial project? Our Arusha & Moshi experts deliver excellence on time. From brewery coatings to mega structures let's bring your vision to life.
           </p>
           <div className="flex flex-wrap justify-center gap-4 mb-8">
             <div className="flex items-center gap-2 text-gray-700">

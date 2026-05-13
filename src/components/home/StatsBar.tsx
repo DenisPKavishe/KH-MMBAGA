@@ -3,10 +3,10 @@
 import { useEffect, useState, useRef } from 'react';
 
 const stats = [
-  { value: 15, suffix: '+', label: 'Years Experience' },
-  { value: 180, suffix: '+', label: 'Projects Completed' },
-  { value: 48, suffix: '+', label: 'Expert Workers' },
-  { value: 12, suffix: '+', label: 'Awards Won' },
+  { value: 5, suffix: '+', label: 'Projects Completed' },
+  { value: 20, suffix: '+', label: 'Expert Workers' },
+  { value: 2, suffix: '+', label: 'Business Certificates' },
+  { value: 2, suffix: '+', label: 'Corporate Clients' },
 ];
 
 export default function StatsBar() {

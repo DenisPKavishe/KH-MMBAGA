@@ -34,7 +34,7 @@ export default function AboutSplitSection() {
             <div className="w-24 h-1 bg-orange-500 mx-auto rounded-full mb-6"></div>
             <p className="text-gray-600 text-lg leading-relaxed bg-white/70 backdrop-blur-sm p-4 rounded-2xl inline-block">
               Established in the heart of Tanzania, KH MMBAGA brings unparalleled experience in construction, industrial projects, and premium material supply.
-              With strategic hubs in <strong className="text-gray-800">Arusha</strong> and <strong className="text-gray-800">Moshi</strong>, we've partnered with major breweries, manufacturing giants, and commercial developers.
+              With strategic hubs in <strong className="text-gray-800">Arusha</strong> and <strong className="text-gray-800">Moshi</strong>, we've partnered with major manufacturing giants, and commercial developers.
             </p>
           </div>
         </div>
@@ -55,26 +55,26 @@ export default function AboutSplitSection() {
               <div className="bg-white/90 backdrop-blur-sm p-6 rounded-2xl border-l-8 border-orange-500 shadow-md">
                 <i className="fas fa-quote-left text-orange-300 text-2xl mr-2"></i>
                 <p className="text-gray-700 italic text-lg">
-                  "From structural framing to anti-corrosive painting for breweries, we deliver world-class standards with local reliability. Our supply chain ensures premium materials from trusted global brands always available on site."
+                  "From structural framing to anti-corrosive painting for your dream project, we deliver world-class standards with local reliability. Our supply chain ensures premium materials from trusted global brands always available on site."
                 </p>
-                <p className="font-bold text-gray-800 mt-3">— Khalfan Mmbaga, Managing Director</p>
+                <p className="font-bold text-gray-800 mt-3">— Kaniki Athumani, Managing Director</p>
               </div>
             </div>
             
             <div className="reveal-split transition-all duration-700 delay-300">
               <p className="text-gray-700 leading-relaxed bg-white/80 backdrop-blur-sm p-4 rounded-xl">
-                We don't just build; we create lasting infrastructure. Our team of engineers, certified specialists, and supply experts have executed complex industrial projects, including <strong className="text-orange-600">brewery expansions, factory flooring, heavy-duty coating systems, and commercial complexes</strong>. Whether you need structural steel, construction materials, or turnkey project management — we're your single-point solution.
+                We don't just build; we create lasting infrastructure. Our team of engineers, certified specialists, and supply experts have executed complex industrial projects, including <strong className="text-orange-600">factory flooring, heavy-duty coating systems, and commercial complexes</strong>. Whether you need structural steel, construction materials, or turnkey project management we're your single-point solution.
               </p>
             </div>
           </div>
 
           <div className="bg-white shadow-xl rounded-2xl p-6 md:p-8 border border-gray-100 reveal-split transition-all duration-700 delay-400">
             <h3 className="text-2xl font-bold text-gray-800 flex items-center gap-2">
-              <i className="fas fa-beer text-orange-500"></i> Trusted by Breweries & Top Enterprises
+              <i className="fas fa-beer text-orange-500"></i> Trusted by Logistic & Top Enterprises
             </h3>
             <div className="h-1 w-20 bg-orange-500 my-3 rounded"></div>
             <p className="text-gray-600 mb-6">
-              Partnering with leading names in Arusha, Moshi, and the wider Kilimanjaro region — we've delivered construction and supply excellence across the beverage, logistics, and manufacturing sectors.
+              Partnering with leading names in Arusha, Moshi, and the wider Kilimanjaro region we've delivered construction and supply excellence across the beverage, logistics, and manufacturing sectors.
             </p>
             
             <div className="grid grid-cols-2 gap-4 mb-8">
@@ -127,7 +127,7 @@ export default function AboutSplitSection() {
         <div className="mt-16 flex flex-wrap justify-center gap-6 items-center border-y py-10 border-gray-200 reveal-split transition-all duration-700 delay-500">
           <div className="text-center bg-white px-5 py-5 rounded-lg">
             <i className="fas fa-medal text-orange-400 text-2xl"></i>
-            <p className="text-xs font-semibold text-gray-600">ISO Certified Processes</p>
+            <p className="text-xs font-semibold text-gray-600">Certified Processes</p>
           </div>
           <div className="text-center bg-white px-5 py-5 rounded-lg">
             <i className="fas fa-hand-sparkles text-orange-400 text-2xl"></i>

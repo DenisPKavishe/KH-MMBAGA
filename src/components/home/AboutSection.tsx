@@ -40,8 +40,8 @@ export default function AboutSection() {
               inView ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'
             }`}
           >
-            KH MMBAGA Construction and Supplier was founded on a singular belief — that every
-            structure tells a story. For over fifteen years we have delivered transformative
+            KH MMBAGA Construction and Supplier was founded on a singular belief that every
+            structure tells a story. We have delivered transformative
             construction, renovation, and supply projects with an unwavering commitment to quality,
             safety, and client satisfaction.
           </p>
@@ -52,15 +52,15 @@ export default function AboutSection() {
           >
             From groundbreaking commercial developments to reliable material supply, our
             multidisciplinary team of engineers, architects, and craftspeople brings precision and
-            passion to every square meter we build. We don't just erect buildings — we create
+            passion to every square meter we build. We don't just erect buildings we create
             lasting legacies.
           </p>
 
           {/* Mini feature list */}
           <ul className="space-y-3 mb-8">
             {[
-              'ISO-certified construction management practices',
-              'Full-service from design and planning to handover',
+              'Certified construction management practices',
+              'Full service from design and planning to handover',
               'Premium construction material supply chain',
             ].map((item, index) => (
               <li
@@ -122,7 +122,7 @@ export default function AboutSection() {
           </div>
 
           {/* Float badge */}
-          <div className="absolute -bottom-6 -left-6 bg-dark text-white rounded-2xl p-5 shadow-xl">
+          {/* <div className="absolute -bottom-6 -left-6 bg-dark text-white rounded-2xl p-5 shadow-xl">
             <div className="flex items-center gap-3">
               <i className="fas fa-award text-primary text-3xl"></i>
               <div>
@@ -130,7 +130,7 @@ export default function AboutSection() {
                 <div className="text-xs text-gray-400">Years of Excellence</div>
               </div>
             </div>
-          </div>
+          </div> */}
         </div>
       </div>
     </section>

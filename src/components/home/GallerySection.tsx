@@ -129,7 +129,7 @@ export default function GallerySection() {
                 inView ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'
               }`}
             >
-              A curated window into our work — every image a testament to craftsmanship and
+              A curated window into our work every image a testament to craftsmanship and
               commitment.
             </p>
           </div>

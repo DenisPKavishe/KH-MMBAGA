@@ -53,7 +53,7 @@ export default function DirectorSection() {
         <div className="flex flex-col lg:flex-row gap-12 items-center">
           <div className="lg:w-1/2 director-img-wrapper rounded-3xl shadow-2xl reveal-director transition-all duration-700 delay-100">
             <img
-              src="https://images.unsplash.com/photo-1560250097-0b93528c311a?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+              src="./images/khan.png"
               alt="Managing Director - Tanzania Construction"
               className="w-full h-auto object-cover rounded-3xl"
             />
@@ -66,15 +66,15 @@ export default function DirectorSection() {
           <div className="lg:w-1/2 space-y-6 reveal-director transition-all duration-700 delay-200">
             <div>
               <h3 className="text-3xl font-bold text-gray-800">
-                Khalfan Mmbaga, <span className="text-orange-500 text-xl">P.Eng, MBA</span>
+                Kaniki Athumani, <span className="text-orange-500 text-xl"></span>
               </h3>
               <p className="text-gray-500 text-lg mt-1">Founder & Managing Director</p>
               <div className="flex flex-wrap items-center gap-2 mt-2">
                 <span className="bg-orange-100 text-orange-600 text-xs px-3 py-1 rounded-full">
-                  <i className="fas fa-trophy"></i> 15+ Years Experience
+                  <i className="fas fa-trophy"></i> 5+ Years Experience
                 </span>
                 <span className="bg-green-100 text-green-600 text-xs px-3 py-1 rounded-full">
-                  <i className="fas fa-check-circle"></i> 180+ Projects
+                  <i className="fas fa-check-circle"></i> 18+ Projects
                 </span>
                 <span className="bg-blue-100 text-blue-600 text-xs px-3 py-1 rounded-full">
                   <i className="fas fa-building"></i> Arusha & Moshi
@@ -83,7 +83,7 @@ export default function DirectorSection() {
             </div>
 
             <p className="text-gray-600 leading-relaxed">
-              Khalfan leads our team with an unwavering commitment to excellence. Under his leadership, KH MMBAGA has become the most trusted partner for breweries, industrial facilities, and commercial developers across Arusha, Moshi, and Kilimanjaro region. His hands-on approach ensures every project meets international standards while respecting local expertise and sustainable practices.
+              Kaniki leads our team with an unwavering commitment to excellence. Under his leadership, KH MMBAGA has become the most trusted partner for breweries, industrial facilities, and commercial developers across Arusha, Moshi, and Kilimanjaro region. His hands-on approach ensures every project meets international standards while respecting local expertise and sustainable practices.
             </p>
 
             <div className="border-t border-gray-200 pt-6 mt-4">
@@ -93,19 +93,19 @@ export default function DirectorSection() {
               <div className="space-y-3">
                 <div className="flex items-center gap-3 text-gray-700 group cursor-pointer" onClick={handleCall}>
                   <i className="fas fa-phone-alt text-orange-500 w-6 text-lg"></i>
-                  <span className="group-hover:text-orange-600 transition">+255 756 000 123 (Office)</span>
+                  <span className="group-hover:text-orange-600 transition">+255 766 689 136 (Office)</span>
                 </div>
                 <div className="flex items-center gap-3 text-gray-700 group cursor-pointer" onClick={handleWhatsApp}>
                   <i className="fas fa-mobile-alt text-orange-500 w-6 text-lg"></i>
-                  <span className="group-hover:text-orange-600 transition">+255 784 567 890 (Mobile)</span>
+                  <span className="group-hover:text-orange-600 transition">+255 755 689 137 (Mobile)</span>
                 </div>
                 <div className="flex items-center gap-3 text-gray-700 group cursor-pointer" onClick={handleEmail}>
                   <i className="fas fa-envelope text-orange-500 w-6 text-lg"></i>
-                  <span className="group-hover:text-orange-600 transition">khalfan@khmmbaga.co.tz</span>
+                  <span className="group-hover:text-orange-600 transition">khmmbagacompanyltd@gmail.com</span>
                 </div>
                 <div className="flex items-center gap-3 text-gray-700 group">
                   <i className="fas fa-map-marker-alt text-orange-500 w-6 text-lg"></i>
-                  <span className="group-hover:text-orange-600 transition">Plot 45, Nyerere Road, Arusha, Tanzania</span>
+                  <span className="group-hover:text-orange-600 transition"> Arusha, Tanzania</span>
                 </div>
               </div>
             </div>

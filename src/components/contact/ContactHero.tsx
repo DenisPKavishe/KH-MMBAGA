@@ -39,7 +39,7 @@ export default function ContactHero() {
             Let's Build <span className="shine-text">Together</span>
           </h1>
           <p className="text-xl md:text-2xl text-gray-100 max-w-2xl mx-auto font-light leading-relaxed bg-black/30 p-4 rounded-2xl backdrop-blur-sm">
-            Whether you have a project in mind, need expert consultation, or want to discuss supply solutions — our team in Arusha & Moshi is ready to assist.
+            Whether you have a project in mind, need expert consultation, or want to discuss supply solutions our team in Arusha & Moshi is ready to assist.
           </p>
         </div>
       </div>

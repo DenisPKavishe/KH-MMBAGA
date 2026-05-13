@@ -40,7 +40,7 @@ export default function ProjectsHero() {
             Our <span className="shine-text">Project Portfolio</span>
           </h1>
           <p className="text-xl md:text-2xl text-gray-100 max-w-2xl mx-auto font-light leading-relaxed bg-black/30 p-4 rounded-2xl backdrop-blur-sm">
-            Construction | Supply | Industrial — Discover our finest projects trusted by industry leaders across Arusha, Moshi, and Tanzania.
+            Construction | Supply | Industrial, Discover our finest projects trusted by industry leaders across Arusha, Moshi, and Tanzania.
           </p>
         </div>
       </div>

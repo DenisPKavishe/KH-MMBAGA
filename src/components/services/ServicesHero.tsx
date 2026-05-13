@@ -40,7 +40,7 @@ export default function ServicesHero() {
             Our <span className="shine-text">Services</span>
           </h1>
           <p className="text-xl md:text-2xl text-gray-100 max-w-2xl mx-auto font-light leading-relaxed bg-black/30 p-4 rounded-2xl backdrop-blur-sm">
-            From structural construction to material supply — we deliver excellence across Tanzania.
+            From structural construction to material supply we deliver excellence across Tanzania.
           </p>
         </div>
       </div>

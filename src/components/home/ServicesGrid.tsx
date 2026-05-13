@@ -8,42 +8,42 @@ const services = [
     icon: 'fas fa-drafting-compass',
     title: 'Architecture & Design',
     description:
-      'Our architects blend functionality and aesthetics to create spaces that inspire — from initial sketches to final blueprints.',
+      'Our architects blend functionality and aesthetics to create spaces that inspire from initial sketches to final blueprints.',
     link: '/contact',
   },
   {
     icon: 'fas fa-building',
     title: 'General Construction',
     description:
-      'Full-cycle construction management for residential, commercial, and mixed-use developments delivered on time and within budget.',
+      'Full cycle construction management for residential, commercial, and mixed-use developments delivered on time and within budget.',
     link: '/contact',
   },
   {
     icon: 'fas fa-wrench',
     title: 'Renovation & Remodeling',
     description:
-      'Breathing new life into existing structures — from complete gut renovations to targeted upgrades that add real value.',
+      'Breathing new life into existing structures from complete gut renovations to targeted upgrades that add real value.',
     link: '/contact',
   },
   {
     icon: 'fas fa-industry',
     title: 'Industrial Services',
     description:
-      'Factories, warehouses, power plants — our industrial division handles the most demanding construction challenges with ease.',
+      'Factories, warehouses, power plants our industrial division handles the most demanding construction challenges with ease.',
     link: '/contact',
   },
   {
     icon: 'fas fa-truck',
     title: 'Material Supply',
     description:
-      'Premium construction materials, tools, safety equipment — reliable supply chain for projects of any scale.',
+      'Premium construction materials, tools, safety equipment reliable supply chain for projects of any scale.',
     link: '/hardware',
   },
   {
     icon: 'fas fa-tools',
     title: 'Maintenance & Repair',
     description:
-      'Preventive maintenance, rapid response repairs, and long-term facility management — keeping your assets performing at their best.',
+      'Preventive maintenance, rapid response repairs, and long term facility management keeping your assets performing at their best.',
     link: '/contact',
   },
 ];
@@ -85,7 +85,7 @@ export default function ServicesGrid() {
               inView ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'
             }`}
           >
-            End-to-end construction and supply services — crafted with precision, delivered with
+            End to end construction and supply services crafted with precision, delivered with
             integrity.
           </p>
         </div>

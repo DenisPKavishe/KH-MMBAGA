@@ -70,7 +70,7 @@ export default function HardwareStore() {
               inView ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'
             }`}
           >
-            Professional-grade tools and construction materials available for purchase or hire —
+            Professional-grade tools and construction materials available for purchase or hire
             sourced from trusted global brands.
           </p>
         </div>

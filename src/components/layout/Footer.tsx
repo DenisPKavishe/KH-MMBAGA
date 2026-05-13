@@ -27,7 +27,7 @@ export default function Footer() {
               CONSTRUCTION &amp; SUPPLIER
             </p>
             <p className="text-gray-400 text-sm leading-relaxed mb-6">
-              Building greatness since 2008. KH MMBAGA is Tanzania's trusted partner for construction, renovation, industrial services, and premium material supply.
+              Building greatness since 2026. KH MMBAGA is Tanzania's trusted partner for construction, renovation, industrial services, and premium material supply.
             </p>
             <div className="flex gap-3">
               <a href="#" className="w-9 h-9 rounded-full bg-white/10 flex items-center justify-center text-gray-400 hover:bg-primary hover:text-white transition-all text-sm">
@@ -40,7 +40,7 @@ export default function Footer() {
                 <i className="fab fa-instagram"></i>
               </a>
               <a href="#" className="w-9 h-9 rounded-full bg-white/10 flex items-center justify-center text-gray-400 hover:bg-primary hover:text-white transition-all text-sm">
-                <i className="fab fa-linkedin-in"></i>
+                <i className="fab fa-whatsapp"></i>
               </a>
             </div>
           </div>
@@ -52,7 +52,6 @@ export default function Footer() {
               <li><Link href="/" className="text-gray-400 text-sm hover:text-primary transition-colors">Home</Link></li>
               <li><Link href="/about" className="text-gray-400 text-sm hover:text-primary transition-colors">About Us</Link></li>
               <li><Link href="/services" className="text-gray-400 text-sm hover:text-primary transition-colors">Services</Link></li>
-              <li><Link href="/projects" className="text-gray-400 text-sm hover:text-primary transition-colors">Projects</Link></li>
               <li><Link href="/gallery" className="text-gray-400 text-sm hover:text-primary transition-colors">Gallery</Link></li>
               <li><Link href="/hardware" className="text-gray-400 text-sm hover:text-primary transition-colors">Hardware</Link></li>
               <li><Link href="/contact" className="text-gray-400 text-sm hover:text-primary transition-colors">Contact</Link></li>
@@ -78,26 +77,26 @@ export default function Footer() {
             <ul className="space-y-4">
               <li className="flex gap-3 text-gray-400 text-sm">
                 <i className="fas fa-map-marker-alt text-primary mt-0.5 w-4 flex-shrink-0"></i>
-                Plot 45, Nyerere Road, Arusha, Tanzania
+                P.O.Box 999, Arusha, Tanzania
               </li>
               <li className="flex gap-3 text-gray-400 text-sm">
                 <i className="fas fa-phone text-primary mt-0.5 w-4 flex-shrink-0"></i>
-                +255 756 000 123
+                +255 766 689 136
               </li>
               <li className="flex gap-3 text-gray-400 text-sm">
                 <i className="fas fa-envelope text-primary mt-0.5 w-4 flex-shrink-0"></i>
-                info@khmmbaga.co.tz
+                khmmbagacompanyltd@gmail.com
               </li>
               <li className="flex gap-3 text-gray-400 text-sm">
                 <i className="fas fa-clock text-primary mt-0.5 w-4 flex-shrink-0"></i>
-                Mon – Sat: 7:00 AM – 6:00 PM
+                Mon – Sat: 8:00 AM – 6:00 PM
               </li>
             </ul>
           </div>
         </div>
 
         <div className="border-t border-white/10 pt-8 flex flex-col sm:flex-row justify-between items-center gap-4 text-gray-500 text-xs">
-          <p>© 2025 KH MMBAGA Construction and Supplier. All rights reserved.</p>
+          <p>© 2026 KH MMBAGA Construction and Supplier. All rights reserved.</p>
           <div className="flex gap-5">
             <Link href="/privacy" className="hover:text-primary transition-colors">Privacy Policy</Link>
             <Link href="/terms" className="hover:text-primary transition-colors">Terms of Use</Link>

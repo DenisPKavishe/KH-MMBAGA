@@ -21,15 +21,15 @@ export default function ContactMethods() {
   }, []);
 
   const handleWhatsApp = () => {
-    window.open('https://wa.me/255784567890?text=Hello%20KH%20MMBAGA%2C%20I%27m%20interested%20in%20your%20construction%20and%20supply%20services.%20Please%20share%20more%20information.', '_blank');
+    window.open('https://wa.me/255766689136?text=Hello%20KH%20MMBAGA%2C%20I%27m%20interested%20in%20your%20construction%20and%20supply%20services.%20Please%20share%20more%20information.', '_blank');
   };
 
   const handleEmail = () => {
-    window.location.href = 'mailto:info@khmmbaga.co.tz?subject=Project%20Inquiry%20-%20KH%20MMBAGA&body=Hello%2C%0A%0AI%20would%20like%20to%20inquire%20about%20your%20construction%20and%20supply%20services%20in%20Arusha%2FMoshi.%0A%0AThank%20you.';
+    window.location.href = 'mailto:khmmbagacompanyltd@gmail.com?subject=Project%20Inquiry%20-%20KH%20MMBAGA&body=Hello%2C%0A%0AI%20would%20like%20to%20inquire%20about%20your%20construction%20and%20supply%20services%20in%20Arusha%2FMoshi.%0A%0AThank%20you.';
   };
 
   const handleCall = () => {
-    window.location.href = 'tel:+255756000123';
+    window.location.href = 'tel:+255766689136';
   };
 
   return (
@@ -56,7 +56,7 @@ export default function ContactMethods() {
             </div>
             <h3 className="text-2xl font-bold text-gray-800 mb-3">WhatsApp Chat</h3>
             <p className="text-gray-500 mb-4">Instant support & quick quotes</p>
-            <p className="text-green-600 font-semibold mb-5">+255 784 567 890</p>
+            <p className="text-green-600 font-semibold mb-5">+255 766 689 136</p>
             <button
               onClick={handleWhatsApp}
               className="w-full bg-green-500 hover:bg-green-600 text-white font-bold py-3 px-6 rounded-xl transition-all duration-300 transform hover:scale-105 shadow-md flex items-center justify-center gap-2 group"
@@ -74,7 +74,7 @@ export default function ContactMethods() {
             </div>
             <h3 className="text-2xl font-bold text-gray-800 mb-3">Email Us</h3>
             <p className="text-gray-500 mb-4">For detailed inquiries & proposals</p>
-            <p className="text-blue-600 font-semibold mb-5">info@khmmbaga.co.tz</p>
+            <p className="text-blue-600 font-semibold mb-5">khmmbagacompanyltd@gmail.com</p>
             <button
               onClick={handleEmail}
               className="w-full bg-blue-500 hover:bg-blue-600 text-white font-bold py-3 px-6 rounded-xl transition-all duration-300 transform hover:scale-105 shadow-md flex items-center justify-center gap-2 group"
@@ -92,7 +92,7 @@ export default function ContactMethods() {
             </div>
             <h3 className="text-2xl font-bold text-gray-800 mb-3">Call Us Directly</h3>
             <p className="text-gray-500 mb-4">Speak with our project team</p>
-            <p className="text-orange-600 font-semibold mb-5">+255 756 000 123</p>
+            <p className="text-orange-600 font-semibold mb-5">+255 755 689 137</p>
             <button
               onClick={handleCall}
               className="w-full bg-orange-500 hover:bg-orange-600 text-white font-bold py-3 px-6 rounded-xl transition-all duration-300 transform hover:scale-105 shadow-md flex items-center justify-center gap-2 group"
@@ -110,7 +110,7 @@ export default function ContactMethods() {
               <i className="fas fa-building text-orange-500"></i> Office Locations
             </h4>
             <div className="space-y-3 text-gray-600">
-              <p><i className="fas fa-map-pin text-orange-400 w-5"></i> <strong>Arusha HQ:</strong> Plot 45, Nyerere Road, P.O. Box 2301, Arusha, Tanzania</p>
+              <p><i className="fas fa-map-pin text-orange-400 w-5"></i> <strong>Arusha HQ:</strong> P.O. Box 999, Arusha, Tanzania</p>
               <p><i className="fas fa-map-pin text-orange-400 w-5"></i> <strong>Moshi Branch:</strong> Kilimanjaro Road, Moshi Urban, Kilimanjaro Region</p>
               <p><i className="fas fa-clock text-orange-400 w-5"></i> <strong>Emergency Support:</strong> 24/7 via WhatsApp</p>
             </div>

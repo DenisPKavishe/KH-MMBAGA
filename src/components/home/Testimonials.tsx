@@ -77,7 +77,7 @@ export default function Testimonials() {
               inView ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'
             }`}
           >
-            Our greatest achievement is the trust our clients place in us — and the praise they
+            Our greatest achievement is the trust our clients place in us and the praise they
             share when we deliver beyond expectations.
           </p>
         </div>

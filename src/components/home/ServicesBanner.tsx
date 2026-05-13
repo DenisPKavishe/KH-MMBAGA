@@ -23,14 +23,14 @@ export default function ServicesBanner() {
             }`}
             ref={ref}
           >
-            Providing Personalized &amp; High-Quality Construction and Supply Services
+            Providing Personalized &amp; High Quality Construction and Supply Services
           </h2>
           <p
             className={`text-gray-300 text-base leading-relaxed mb-6 transition-all duration-700 delay-100 ${
               inView ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'
             }`}
           >
-            We manage your dream building from concept to completion — with transparency,
+            We manage your dream building from concept to completion with transparency,
             precision, and a team that genuinely cares about your outcome.
           </p>
           <Link

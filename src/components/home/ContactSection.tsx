@@ -40,13 +40,13 @@ export default function ContactSection() {
           >
             Whether you have a fully fleshed blueprint or just a spark of an idea, the KH MMBAGA
             team is ready to listen, advise, and deliver. Great projects start with a single
-            conversation — make yours today.
+            conversation make yours today.
           </p>
 
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6 max-w-4xl mx-auto">
             {[
-              { icon: 'fas fa-map-marker-alt', label: 'Address', value: '123 Construction Avenue, Arusha, Tanzania' },
-              { icon: 'fas fa-phone', label: 'Phone', value: '+255 712 345 678' },
+              { icon: 'fas fa-map-marker-alt', label: 'Address', value: 'P.O.Box 999, Arusha, Tanzania' },
+              { icon: 'fas fa-phone', label: 'Phone', value: '+255 766 689 136' },
               { icon: 'fas fa-envelope', label: 'Email', value: 'info@khmmbaga.co.tz' },
               { icon: 'fas fa-clock', label: 'Working Hours', value: 'Mon – Sat: 7:00 AM – 6:00 PM' },
             ].map((item, index) => (

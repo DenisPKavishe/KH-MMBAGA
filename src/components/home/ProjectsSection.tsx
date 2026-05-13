@@ -83,7 +83,7 @@ export default function ProjectsSection() {
               inView ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'
             }`}
           >
-            A glimpse into the work that defines us — projects built with purpose, precision, and
+            A glimpse into the work that defines us projects built with purpose, precision, and
             pride.
           </p>
         </div>
